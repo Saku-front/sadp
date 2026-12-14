@@ -1,0 +1,16 @@
+Project Structure
+
+hr-app/
+|- src/
+|  |-- main/
+|      |-- java/com/example/hrapp/
+|      |   |-- controller/
+|      |   |-- service/
+|      |   |-- repository/
+|      |   |-- model/
+|      |   |-- dto/
+|      |   |-- exception/
+|      |   |-- HrAppApplication.java
+|      |-- resources/
+|          |-- application.properties
+|- pom.xml
